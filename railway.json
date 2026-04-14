@@ -1,0 +1,9 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "buildCommand": "CI=false npm run build"
+  },
+  "deploy": {
+    "startCommand": "npm run start"
+  }
+}
